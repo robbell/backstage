@@ -3,12 +3,12 @@
   "kind": "client",
   "spec": {
     "path": "../../../../../../plugins/catalog-backend/src/schema/openapi.yaml",
-    "sha256": "f05d61c714645188f371267ea7b9387011b948168616b2711565e6f05e0402b4"
+    "sha256": "9fd4296c474e6c4d5ef80f93a89fdd0524172c467b25d70d3bd3a7f9b72dff86"
   },
   "generator": {
     "openapiGenerator": "7.18.0",
     "templateSha256": "967b3b2ecb864084a2f33f757853c3ee4e2b66624955bfec33248b645540967b"
   },
   "additionalProperties": null,
-  "filesSha256": "a4414da6c9d85046ae357271d3f076db90eec5f8d4b63cab7ee887eb23cbcf97"
+  "filesSha256": "62ec7b2f48043070324f48d682f5a0eabf3c24fd38cda380c9cb191d8054a0e5"
 }
