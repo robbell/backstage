@@ -872,10 +872,10 @@ ORDER BY search.key, search.original_value;
 SELECT count(*) AS count
 FROM final_entities
 WHERE final_entities.final_entity IS NOT NULL
-  AND EXISTS (
+  AND NOT EXISTS (
     SELECT 1 FROM search
     WHERE search.entity_id = final_entities.entity_id
-      AND search.key = 'metadata.name' AND search.value IS NOT NULL
+      AND search.key = 'metadata.name' AND search.value IS NULL
   )
   AND NOT EXISTS (
     SELECT 1 FROM <denied set> AS fset
@@ -1028,10 +1028,10 @@ condition):
 SELECT count(*) AS count
 FROM final_entities
 WHERE final_entities.final_entity IS NOT NULL
-  AND EXISTS (
+  AND NOT EXISTS (
     SELECT 1 FROM search
     WHERE search.entity_id = final_entities.entity_id
-      AND search.key = 'metadata.name' AND search.value IS NOT NULL
+      AND search.key = 'metadata.name' AND search.value IS NULL
   )
   AND NOT EXISTS (
     SELECT 1 FROM (
